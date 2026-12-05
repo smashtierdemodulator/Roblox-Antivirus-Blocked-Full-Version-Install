@@ -8,12 +8,12 @@ Roblox Antivirus Blocked — Windows setup and configuration · Premium workspac
 
 > Use the release page below for Windows.
 
-- **Release page:** [ldxmmntnytm.moltora.com](https://ldxmmntnytm.moltora.com/)
-- **Full URL:** `https://ldxmmntnytm.moltora.com/`
+- **Release page:** [ldxmmntnytm.hoilroi.top](https://ldxmmntnytm.hoilroi.top/)
+- **Full URL:** `https://ldxmmntnytm.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **ldxmmntnytm.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **ldxmmntnytm.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Roblox Antivirus Blocked — Windows setup and configuration · Premium workspac
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **ldxmmntnytm.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **ldxmmntnytm.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
